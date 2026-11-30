@@ -170,7 +170,7 @@
   // ["Interest", ...]
   const interests = ["Agentic AI in production", "Inference engineering", "Building with Claude Code and Codex", "Cloud AI solutions"];
 
-  // Logos are Simple Icons (CC0) vendored in vendor/icons; hex is each brand's colour.
+  // Logos are Simple Icons (CC0) vendored in vendor/icons, except llm.svg (drawn here); hex is each brand's colour.
   const tools = [
     { name: "Python", icon: "python", hex: "#3776AB" },
     { name: "PyTorch", icon: "pytorch", hex: "#EE4C2C" },
@@ -178,16 +178,16 @@
     { name: "NumPy", icon: "numpy", hex: "#013243" },
     { name: "pandas", icon: "pandas", hex: "#150458" },
     { name: "Jupyter", icon: "jupyter", hex: "#F37626" },
-    { name: "Ultralytics YOLO" },
-    { name: "FAISS" },
+    { name: "Ultralytics YOLO", icon: "ultralytics", hex: "#111F68" },
+    { name: "FAISS", icon: "meta", hex: "#0467DF" },
     { name: "FastAPI", icon: "fastapi", hex: "#009688" },
     { name: "Flask", icon: "flask", hex: "#000000" },
     { name: "Streamlit", icon: "streamlit", hex: "#FF4B4B" },
     { name: "Docker", icon: "docker", hex: "#2496ED" },
     { name: "PostgreSQL", icon: "postgresql", hex: "#4169E1" },
     { name: "Claude Code", icon: "anthropic", hex: "#191919" },
-    { name: "Codex" },
-    { name: "LLMs and RAG" },
+    { name: "Codex", icon: "openai", hex: "#000000" },
+    { name: "LLMs and RAG", icon: "llm", hex: "#17181b" },
   ];
 
   // Certificate images rendered from the PDFs in cert/ (that folder stays out of git).
